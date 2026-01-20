@@ -2,7 +2,7 @@
 
 https://github.com/pablovi33/BRINKO-FLUX/blob/main/Documentacion/flux_kit_v0.pdf
 
-[[https://github.com/pablovi33/BRINKO-FLUX/blob/main/Documentacion/flux_kit_v0.pdf|Descargar PDF]]
+
 
 '''Brinko Flux Race-Car V1''' es el primer modelo funcional basado en la plataforma '''Brinko Flux'''.
 
