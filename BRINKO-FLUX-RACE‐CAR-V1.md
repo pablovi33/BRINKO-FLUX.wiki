@@ -2,7 +2,8 @@
 
 [https://github.com/pablovi33/BRINKO-FLUX/blob/main/Documentacion/flux_kit_v0.pdf](https://github.com/pablovi33/BRINKO-FLUX/blob/main/Documentacion/flux_kit_v0.pdf)
 
-![Pieza BIK](https://raw.githubusercontent.com/pablovi33/BRINKO-FLUX/main/Documentacion/Imagenes/BIK/Bik-1x2.21.jpg width="20%")
+
+<img src="https://raw.githubusercontent.com/pablovi33/BRINKO-FLUX/main/Documentacion/Imagenes/BIK/Bik-1x2.21.jpg" width="20%">
 
 **Brinko Flux Race-Car V1** es el primer modelo funcional basado en la plataforma **Brinko Flux**.
 
