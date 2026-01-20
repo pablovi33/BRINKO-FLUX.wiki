@@ -10,6 +10,8 @@ Brinko organiza sus componentes en cuatro familias principales, diseñadas para 
 
 https://raw.githubusercontent.com/pablovi33/BRINKO-FLUX/main/Documentacion/Imagenes/BIK/Bik-1x2.21.jpg
 
+![Pieza BIK](https://raw.githubusercontent.com/pablovi33/BRINKO-FLUX/main/Documentacion/Imagenes/BIK/Bik-1x2.21.jpg)
+
 * Piezas fundamentales del sistema
 * Permiten conexiones en todas las direcciones: superior, inferior y laterales
 * Disponibles en múltiples tamaños (1x1, 2x2, 3x3, etc.)
