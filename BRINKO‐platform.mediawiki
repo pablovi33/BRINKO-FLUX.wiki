@@ -8,7 +8,6 @@ Brinko organiza sus componentes en cuatro familias principales, diseñadas para 
 
 ==== 🔷 BIK (Bloques Base) ====
 
-[[Archivo:Bik 2x2.6.jpg|miniaturadeimagen|BIK 2x2]]
 
 * Piezas fundamentales del sistema
 * Permiten conexiones en todas las direcciones: superior, inferior y laterales
@@ -17,7 +16,6 @@ Brinko organiza sus componentes en cuatro familias principales, diseñadas para 
 
 ==== ⚪ ROB (Bloques Redondeados) ====
 
-[[Archivo:Rob1.10.jpg|miniaturadeimagen|ROB 1]]
 
 Versión redondeada de los BIK en una unidad
 Ideal para formas orgánicas y aerodinámicas
