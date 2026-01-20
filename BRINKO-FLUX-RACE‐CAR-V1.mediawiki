@@ -2,6 +2,8 @@
 
 https://github.com/pablovi33/BRINKO-FLUX/blob/main/Documentacion/flux_kit_v0.pdf
 
+[[https://github.com/pablovi33/BRINKO-FLUX/blob/main/Documentacion/flux_kit_v0.pdf|Descargar PDF]]
+
 '''Brinko Flux Race-Car V1''' es el primer modelo funcional basado en la plataforma '''Brinko Flux'''.
 
 Se trata de un vehículo RC sencillo, impreso en 3D, con tracción trasera (2WD) y dirección delantera, diseñado como '''modelo base''' para introducir el sistema de piezas, las interfaces y la filosofía del proyecto.
