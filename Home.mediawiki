@@ -1,3 +1,99 @@
+
+= Brinko Flux =
+
+'''Brinko Flux''' es una '''plataforma abierta de construcción modular''' orientada a la creación de vehículos funcionales impresos en 3D.
+
+No es un juguete tradicional ni un videojuego. Es un '''sistema de piezas''' diseñado para construir, entender y modificar objetos reales, comenzando por un coche RC sencillo con tracción trasera y dirección delantera.
+
+----
+
+== ¿Qué es Brinko Flux? ==
+Brinko Flux es el primer modelo dentro del ecosistema Brinko.  
+Funciona como una plataforma base sobre la cual se pueden desarrollar múltiples configuraciones, carrocerías y extensiones, manteniendo compatibilidad a lo largo del tiempo.
+
+El enfoque no está en el objeto final, sino en el '''proceso de construcción''' y en el lenguaje de piezas que lo hace posible.
+
+----
+
+== ¿Qué puedes hacer con Brinko Flux? ==
+* Construir un vehículo RC funcional desde cero
+* Entender cómo se conectan las piezas y por qué
+* Modificar el diseño sin romper el sistema
+* Reutilizar componentes en proyectos futuros
+* Explorar un sistema modular en evolución
+
+La experiencia está en armar, probar y ajustar, no solo en usar.
+
+----
+
+== Core Platform (abierta) ==
+La '''Core Platform''' de Brinko Flux es abierta y accesible.
+
+Incluye:
+* Instructivo completo en PDF
+* Archivos STL y STEP del chasis base
+* Firmware funcional para control básico
+* Documentación del sistema e interfaces
+* Acceso libre a este wiki
+
+Con el Core puedes imprimir, armar y utilizar el vehículo sin depender de productos adicionales.
+
+----
+
+== Módulos y extensiones ==
+Además del Core, existen módulos y extensiones opcionales que amplían el sistema:
+
+* Carrocerías
+* Variantes estéticas
+* Configuraciones alternativas
+* Kits listos para imprimir
+
+Estas extensiones utilizan el mismo sistema base y permiten ahorrar tiempo, personalizar el vehículo y sostener el desarrollo del proyecto.
+
+----
+
+== ¿Para quién es este proyecto? ==
+Brinko Flux está pensado para personas que disfrutan construir y entender cómo funcionan las cosas:
+
+* Makers y creadores
+* Usuarios de impresión 3D
+* Aficionados a la mecánica básica
+* Personas curiosas que prefieren hacer antes que consumir
+
+No está diseñado como juguete infantil ni como producto de entretenimiento inmediato.
+
+----
+
+== Filosofía del sistema ==
+* Interfaces abiertas
+* Piezas reutilizables
+* Compatibilidad a largo plazo
+* Evolución sin romper lo anterior
+
+El sistema crece sumando posibilidades, no descartando lo existente.
+
+----
+
+== Cómo empezar ==
+# Visita la sección '''Core Platform'''
+# Descarga el instructivo y los archivos
+# Imprime las piezas
+# Arma el vehículo paso a paso
+# Explora mejoras y variaciones
+
+No se requiere experiencia avanzada previa, solo tiempo y curiosidad.
+
+----
+
+== Estado del proyecto ==
+Brinko Flux se encuentra en desarrollo activo.  
+El sistema base es estable y funcional; nuevas piezas y módulos se publicarán conforme evolucione el proyecto.
+
+----
+
+== En una frase ==
+''Un sistema abierto para construir, entender y evolucionar vehículos reales impresos en 3D.''
+
 = Brinko Flux =
 
 '''Brinko Flux''' is an '''open modular construction platform''' focused on creating functional 3D-printed vehicles.
@@ -95,99 +191,5 @@ The core system is stable and functional; new parts and modules will be released
 
 
 
-= Brinko Flux =
-
-'''Brinko Flux''' es una '''plataforma abierta de construcción modular''' orientada a la creación de vehículos funcionales impresos en 3D.
-
-No es un juguete tradicional ni un videojuego. Es un '''sistema de piezas''' diseñado para construir, entender y modificar objetos reales, comenzando por un coche RC sencillo con tracción trasera y dirección delantera.
-
-----
-
-== ¿Qué es Brinko Flux? ==
-Brinko Flux es el primer modelo dentro del ecosistema Brinko.  
-Funciona como una plataforma base sobre la cual se pueden desarrollar múltiples configuraciones, carrocerías y extensiones, manteniendo compatibilidad a lo largo del tiempo.
-
-El enfoque no está en el objeto final, sino en el '''proceso de construcción''' y en el lenguaje de piezas que lo hace posible.
-
-----
-
-== ¿Qué puedes hacer con Brinko Flux? ==
-* Construir un vehículo RC funcional desde cero
-* Entender cómo se conectan las piezas y por qué
-* Modificar el diseño sin romper el sistema
-* Reutilizar componentes en proyectos futuros
-* Explorar un sistema modular en evolución
-
-La experiencia está en armar, probar y ajustar, no solo en usar.
-
-----
-
-== Core Platform (abierta) ==
-La '''Core Platform''' de Brinko Flux es abierta y accesible.
-
-Incluye:
-* Instructivo completo en PDF
-* Archivos STL y STEP del chasis base
-* Firmware funcional para control básico
-* Documentación del sistema e interfaces
-* Acceso libre a este wiki
-
-Con el Core puedes imprimir, armar y utilizar el vehículo sin depender de productos adicionales.
-
-----
-
-== Módulos y extensiones ==
-Además del Core, existen módulos y extensiones opcionales que amplían el sistema:
-
-* Carrocerías
-* Variantes estéticas
-* Configuraciones alternativas
-* Kits listos para imprimir
-
-Estas extensiones utilizan el mismo sistema base y permiten ahorrar tiempo, personalizar el vehículo y sostener el desarrollo del proyecto.
-
-----
-
-== ¿Para quién es este proyecto? ==
-Brinko Flux está pensado para personas que disfrutan construir y entender cómo funcionan las cosas:
-
-* Makers y creadores
-* Usuarios de impresión 3D
-* Aficionados a la mecánica básica
-* Personas curiosas que prefieren hacer antes que consumir
-
-No está diseñado como juguete infantil ni como producto de entretenimiento inmediato.
-
-----
-
-== Filosofía del sistema ==
-* Interfaces abiertas
-* Piezas reutilizables
-* Compatibilidad a largo plazo
-* Evolución sin romper lo anterior
-
-El sistema crece sumando posibilidades, no descartando lo existente.
-
-----
-
-== Cómo empezar ==
-# Visita la sección '''Core Platform'''
-# Descarga el instructivo y los archivos
-# Imprime las piezas
-# Arma el vehículo paso a paso
-# Explora mejoras y variaciones
-
-No se requiere experiencia avanzada previa, solo tiempo y curiosidad.
-
-----
-
-== Estado del proyecto ==
-Brinko Flux se encuentra en desarrollo activo.  
-El sistema base es estable y funcional; nuevas piezas y módulos se publicarán conforme evolucione el proyecto.
-
-----
-
-== En una frase ==
-''Un sistema abierto para construir, entender y evolucionar vehículos reales impresos en 3D.''
 
 
