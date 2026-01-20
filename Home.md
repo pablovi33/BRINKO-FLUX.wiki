@@ -4,7 +4,7 @@
 
 **Brinko Flux** es una **plataforma abierta de construcción modular** orientada a la creación de vehículos funcionales impresos en 3D.
 
-No es un juguete tradicional ni un videojuego. Es un **sistema de piezas** diseñado para construir, entender y modificar objetos reales, comenzando por un coche RC sencillo con tracción trasera y dirección delantera.
+Es un **sistema de piezas** diseñado para construir, entender y modificar objetos reales, comenzando por un coche RC sencillo con tracción trasera y dirección delantera.
 
 ---
 
